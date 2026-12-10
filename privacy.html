@@ -14,7 +14,7 @@
       <header>
         <p class="eyebrow">公式プライバシーポリシー</p>
         <h1>爆サイ爆速検索 プライバシーポリシー</h1>
-        <p class="updated"><strong>最終更新日:</strong> 2026年12月1日</p>
+        <p class="updated"><strong>最終更新日:</strong> 2026年12月10日</p>
         <nav aria-label="プライバシーポリシーのナビゲーション">
           <a href="./">サポート</a>
           <a aria-current="page" href="privacy.html">プライバシーポリシー</a>
@@ -35,7 +35,7 @@
         <p>パスワードその他の機微な情報をメールで送らないでください。問い合わせの解決に必要な情報だけを送信してください。</p>
 
         <h2>2. 本アプリが取り扱う情報</h2>
-        <p>本アプリはアカウント登録を必要とせず、氏名、住所、連絡先、正確な位置情報、写真、マイク録音、健康情報またはクレジットカード情報の入力を求めません。</p>
+        <p>原文の閲覧・検索はアカウント登録なしで利用できます。翻訳アカウント機能を搭載するバージョンで無料翻訳枠を利用する場合は、メールアドレスの登録と確認が必要です。プレミアムによる翻訳と購入の復元では、翻訳アカウントへのログインは不要です。</p>
 
         <h3>端末内に保存する情報</h3>
         <ul>
@@ -80,6 +80,21 @@
         <p>サポートへメールした場合、GoogleのGmailを通じて、メールアドレス、氏名、問い合わせ内容、端末・アプリ情報、添付ファイルなど、利用者が任意に送信した情報を受け取ります。</p>
         <p>本ポリシーおよびサポートページの公開にはGitHub Pagesを使用します。ページを閲覧した場合、GitHubがIPアドレス、リクエスト日時、User-Agent、セキュリティログなどの通常のWeb通信情報を処理する場合があります。</p>
 
+        <h3 id="translation-account">翻訳アカウントを搭載するバージョンでのデータ</h3>
+        <p>Google Firebase Authenticationはメールアドレス、認証情報とユーザーIDを、アカウントの認証・メール確認・パスワード再設定のために処理します。Cloud FirestoreはユーザーIDに対応する翻訳済みスレッドID（最大10件）と翻訳検索ごとのランダムID（最大20件）を保存し、再インストールや別端末でも無料枠を引き継げるようにします。Firestoreに投稿の本文、訳文、検索語を保存しません。</p>
+        <p>認証情報と無料枠の記録はアカウントを利用できる間保持します。削除時は認証アカウントと無料枠の記録を消去します。削除処理中の古いセッションから無料枠が再作成されることを防ぐため、旧ユーザーIDに紐づく削除済みフラグを不正防止の記録として保持します。このフラグにはメールアドレスや利用履歴は含まれません。<a href="account-deletion.html">翻訳アカウントの削除</a>から手順を確認できます。</p>
+        <details lang="en">
+          <summary>Translation account and deletion</summary>
+          <p>Reading and searching the original text require no account. In versions with free translation allowances, Google Firebase Authentication handles email, credentials and user ID for sign-in, email verification and password resets. Cloud Firestore keeps up to 10 translated thread IDs and 20 random translated-search IDs per user to carry the allowance across devices. Firestore does not store posts, translated text or search terms. We delete the account and allowance records on request. We retain a deletion flag linked to the former user ID to prevent old sessions from recreating the allowance. It contains no email or usage history. <a href="account-deletion.html#en">Request account deletion</a>.</p>
+        </details>
+        <details lang="zh-Hans">
+          <summary>翻译账号与删除</summary>
+          <p>浏览和搜索原文无需账号。提供免费翻译额度的版本使用 Google Firebase Authentication 处理电子邮件、登录凭据和用户 ID，以便登录、验证邮件和重置密码。Cloud Firestore 按用户保存最多 10 个已翻译主题 ID 和 20 个随机翻译搜索 ID，以便跨设备保留额度。Firestore 不保存帖子正文、译文或搜索词。收到请求后会删除账号和额度记录。为防止旧会话重新写入额度，仍保留与原用户 ID 关联的删除标记，其中没有邮箱或使用记录。<a href="account-deletion.html#zh">申请删除账号</a>。</p>
+        </details>
+        <details lang="hi">
+          <summary>अनुवाद खाता और उसे मिटाने का तरीका</summary>
+          <p>मूल सामग्री पढ़ने और खोजने के लिए खाते की ज़रूरत नहीं है। मुफ़्त अनुवाद सीमा वाले संस्करणों में Google Firebase Authentication साइन-इन, ईमेल की पुष्टि और पासवर्ड रीसेट के लिए ईमेल, लॉगिन जानकारी और उपयोगकर्ता आईडी संभालता है। Cloud Firestore अलग-अलग डिवाइस पर सीमा जारी रखने के लिए अधिकतम 10 अनुवादित थ्रेड आईडी और 20 यादृच्छिक खोज आईडी सहेजता है। इसमें पोस्ट, अनुवाद या खोज शब्द नहीं सहेजे जाते। अनुरोध पर खाता और सीमा संबंधी रिकॉर्ड मिटाए जाते हैं। पुराने सत्र से रिकॉर्ड दोबारा बनने से रोकने के लिए पुरानी उपयोगकर्ता आईडी से जुड़ा एक संकेत रखा जाता है, जिसमें ईमेल या इस्तेमाल का इतिहास नहीं होता। <a href="account-deletion.html#hi">खाता मिटाने का अनुरोध करें</a>।</p>
+        </details>
         <h2>3. 利用目的</h2>
         <ul>
           <li>掲示板の閲覧、検索および未読管理を提供するため</li>
@@ -98,7 +113,7 @@
         <p>運営者は、端末内に保存された情報を収集せず、個人情報を金銭の対価として販売しません。利用者の操作、サービス提供または法令対応に必要な範囲で、次の事業者が情報を処理する場合があります。</p>
         <ul>
           <li>爆サイ.com: 公開ページの提供、投稿および通報</li>
-          <li>Google: 広告対応版のAdMob・UMPによる広告配信、同意管理、分析・不正防止、Gmailによるサポートメールの処理、およびML Kitの言語モデル配信、診断・利用分析</li>
+          <li>Google: 広告対応版のAdMob・UMPによる広告配信、同意管理、分析・不正防止、Gmailによるサポートメールの処理、Firebaseによる翻訳アカウント認証と無料枠の管理、およびML Kitの言語モデル配信、診断・利用分析</li>
           <li>GitHub: 公開プライバシー・サポートページおよび運営設定JSONのホスティング</li>
           <li>利用者が選択した共有先: URLまたはバックアップファイルの受け取り</li>
         </ul>
@@ -108,7 +123,7 @@
         <p>サポートメールは、問い合わせ対応、法令遵守、不正防止または権利保護に必要な期間だけ保持し、その後、実務上可能な範囲で削除します。爆サイ.com、Google、GitHubおよび共有先は、それぞれのポリシーに従って情報を保持します。</p>
 
         <h2>7. 利用者の選択肢</h2>
-        <p>本アプリには利用者アカウントがなく、運営者のサーバーに紐づくアカウントデータもありません。端末内データは、アプリ内の削除機能、OSのアプリデータ消去、またはアンインストールにより削除できます。運営者が管理するサポート情報へのアクセス、訂正または削除を希望する場合は、上記メールアドレスへ連絡してください。</p>
+        <p>翻訳アカウントは、アプリの「設定 → 無料翻訳アカウント → 翻訳アカウントを削除」または<a href="account-deletion.html">翻訳アカウントの削除</a>ページから削除を依頼できます。端末内データは、アプリ内の削除機能、OSのアプリデータ消去、またはアンインストールにより削除できます。運営者が管理するサポート情報へのアクセス、訂正または削除を希望する場合は、上記メールアドレスへ連絡してください。</p>
 
         <h2>8. 安全管理</h2>
         <p>外部サービスとの通信にはHTTPSを使用します。ただし、いかなる通信・保存方法も完全に安全ではなく、絶対的な安全性を保証するものではありません。バックアップファイルの保存先、共有先および端末自体の安全管理は利用者の責任となります。</p>
@@ -128,3 +143,4 @@
     </div>
   </body>
 </html>
+
